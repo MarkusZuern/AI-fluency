@@ -1,0 +1,204 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;AI Fluency Self-Assessment&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg: #13233d;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg-2: #1a3154;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--panel: #1b2f4f;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--panel-2: #243b60;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--line: rgba(255,255,255,.09);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text: #f4f7fb;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted: #bed0e6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent: #ff9f1c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-2: #ffbf69;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-3: #ffd28f;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--good: #87d37c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--warn: #ffcf70;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--shadow: 0 24px 60px rgba(5, 13, 26, .35);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--radius: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>* { box-sizing: border-box; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at top left, rgba(255,159,28,.12), transparent 28%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at right 20%, rgba(255,191,105,.08), transparent 24%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.wrap { max-width: 1180px; margin: 0 auto; padding: 28px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: var(--radius);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero { padding: 34px; margin-bottom: 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eyebrow {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex; align-items: center; gap: 8px; font-size: 12px; letter-spacing: .12em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase; color: var(--accent-2); margin-bottom: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1 { font-size: clamp(32px, 5vw, 64px); line-height: .95; margin: 0 0 14px; max-width: 11ch; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lead { font-size: 18px; color: var(--muted); line-height: 1.55; max-width: 62ch; margin: 0 0 18px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.privacy {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 14px 16px; border-radius: 16px; background: rgba(255,159,28,.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,191,105,.22); color: #fff0d7; font-size: 14px; line-height: 1.5; margin-bottom: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.mini {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--line); border-radius: 16px; padding: 14px; background: rgba(255,255,255,.03);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.mini strong { display: block; font-size: 22px; margin-bottom: 2px; color: var(--accent-2); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.mini span { color: var(--muted); font-size: 13px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.quiz-card, .result-card { padding: 28px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.progress-top { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.progress-meta { color: var(--muted); font-size: 14px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.progress-bar { width: 100%; height: 10px; border-radius: 999px; background: rgba(255,255,255,.06); overflow: hidden; margin-bottom: 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.progress-fill {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 100%; width: 8.333%; background: linear-gradient(90deg, var(--accent), var(--accent-2));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px; transition: width .35s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.question-title { font-size: clamp(24px, 3vw, 34px); line-height: 1.12; margin: 0 0 22px; max-width: 25ch; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.options { display: grid; gap: 14px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.option {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; text-align: left; padding: 18px 18px 18px 20px; border-radius: 18px; border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015)); color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer; transition: transform .15s ease, border-color .2s ease, background .2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.option:hover { transform: translateY(-2px); border-color: rgba(255,191,105,.48); background: rgba(255,159,28,.10); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.option-num { color: var(--accent-2); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 8px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.option-title { font-size: 18px; font-weight: 700; margin-bottom: 6px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.option-desc { color: var(--muted); line-height: 1.45; font-size: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.result { display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.result.show { display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.score-row { display: grid; grid-template-columns: 1.05fr .95fr; gap: 24px; margin-bottom: 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.score-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 24px; border-radius: 20px; background: linear-gradient(180deg, rgba(255,159,28,.14), rgba(255,255,255,.02));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,191,105,.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.score { font-size: clamp(48px, 9vw, 88px); line-height: .9; margin: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tier { font-size: 28px; margin: 8px 0 4px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stars { display: flex; gap: 6px; align-items: center; margin: 10px 0 12px; font-size: 28px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.star { color: rgba(255,255,255,.18); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.star.filled { color: var(--accent-2); text-shadow: 0 0 18px rgba(255,191,105,.18); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.star-rating-text { color: var(--muted); font-size: 14px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.insight { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 62ch; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn { appearance: none; border: 0; cursor: pointer; border-radius: 14px; padding: 13px 16px; font-weight: 700; font-size: 14px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary { background: var(--accent); color: #2b1700; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-secondary { background: rgba(255,255,255,.06); color: var(--text); border: 1px solid var(--line); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.viz-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.panel { padding: 22px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.panel h3 { margin: 0 0 14px; font-size: 18px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>canvas { width: 100%; height: auto; display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bars { display: grid; gap: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bar-row { display: grid; grid-template-columns: 220px 1fr 42px; gap: 12px; align-items: center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bar-label { color: var(--muted); font-size: 13px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bar-track { position: relative; height: 12px; border-radius: 999px; background: rgba(255,255,255,.07); overflow: hidden; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bar-fill { position: absolute; inset: 0 auto 0 0; width: 0; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bar-score { font-weight: 700; text-align: right; color: var(--accent-3); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill-list { display: flex; flex-wrap: wrap; gap: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill { padding: 10px 12px; border-radius: 999px; font-size: 14px; background: rgba(255,255,255,.05); border: 1px solid var(--line); color: var(--text); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill.weak { border-color: rgba(255,207,112,.3); background: rgba(255,207,112,.1); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill.strong { border-color: rgba(135,211,124,.28); background: rgba(135,211,124,.1); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer-note { margin-top: 18px; color: var(--muted); font-size: 13px; line-height: 1.5; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand { margin-top: 18px; color: #fff0d7; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 920px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.score-row, .viz-wrap { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.bar-row { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>h1 { max-width: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="card hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow"&gt;AI Fluency Diagnostic&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1&gt;How do you actually use AI?&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="lead"&gt;This is not a test of enthusiasm. It is a test of behaviour. Twelve questions. One score. No AI hype, no vanity metric, no pretending.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="privacy"&gt;Runs client-side in your browser. No responses are uploaded, submitted or sent anywhere by default. Open locally, or share the file or link directly.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stat-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="mini"&gt;&lt;strong&gt;13&lt;/strong&gt;&lt;span&gt;Questions, one at a time&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="mini"&gt;&lt;strong&gt;100&lt;/strong&gt;&lt;span&gt;Maximum final score&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="mini"&gt;&lt;strong&gt;5★&lt;/strong&gt;&lt;span&gt;Final star rating included&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="mini"&gt;&lt;strong&gt;Local&lt;/strong&gt;&lt;span&gt;Computed in-browser&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="card quiz-card" id="quizCard" style="margin-top:24px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="progress-top"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="eyebrow" id="questionCounter"&gt;Question 1 of 13&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="progress-meta"&gt;Score behaviour, not aspiration.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="progress-bar"&gt;&lt;div class="progress-fill" id="progressFill"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="question-title" id="questionText"&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="options" id="options"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="multiActions" style="display:none;margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn btn-primary" id="multiNextBtn"&gt;Continue&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="result" id="resultScreen" style="margin-top:24px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="share-header" style="display:grid;grid-template-columns:1.15fr .85fr;gap:24px;margin-bottom:24px;align-items:stretch;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card panel" style="padding:24px;background:linear-gradient(135deg, rgba(255,159,28,.18), rgba(255,255,255,.02));border:1px solid rgba(255,191,105,.22);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="eyebrow"&gt;AI Fluency Scorecard&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-size:14px;color:var(--muted);margin-bottom:8px;"&gt;Behaviour over aspiration&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-size:clamp(34px,5vw,54px);line-height:.95;font-weight:800;max-width:12ch;"&gt;How sharp is your AI operating system?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="text-align:right;min-width:180px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-size:13px;color:var(--muted);margin-bottom:6px;"&gt;100-point score&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-size:22px;font-weight:800;color:var(--accent-2);"&gt;12 behaviours&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-size:13px;color:var(--muted);"&gt;LinkedIn / Xing ready&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card panel" style="padding:24px;display:flex;flex-direction:column;justify-content:space-between;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="eyebrow"&gt;Interpretation&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="mini"&gt;&lt;strong style="font-size:18px;"&gt;0-32&lt;/strong&gt;&lt;span&gt;Beginner&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="mini"&gt;&lt;strong style="font-size:18px;"&gt;33-56&lt;/strong&gt;&lt;span&gt;User&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="mini"&gt;&lt;strong style="font-size:18px;"&gt;57-74&lt;/strong&gt;&lt;span&gt;Operator&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="mini"&gt;&lt;strong style="font-size:18px;"&gt;75-92&lt;/strong&gt;&lt;span&gt;Advanced&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="mini"&gt;&lt;strong style="font-size:18px;"&gt;93-100&lt;/strong&gt;&lt;span&gt;Architect&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(255,159,28,.09);border:1px solid rgba(255,191,105,.18);font-size:13px;color:#fff0d7;line-height:1.45;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Architect tier starts at 93/100. That is rare, and that is the point.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card result-card" id="resultCard"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="score-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="score-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;justify-content:space-between;gap:16px</p>
+</body>
+</html>
